@@ -36,18 +36,21 @@ and increases strictly with `1 / |ε|` for a fixed share between zero and one.
   `MacroPath.proposition1` and `MacroPath.corollary1` prove (9) and (10)
   from the price envelope (i) and relative import demand (ii). The proof
   establishes constancy of `log W − (1 / ε) log λⱼⱼ` on the closed interval.
-  The general derivation of Lemma 1 from perfect-competition (Armington or
-  Eaton–Kortum) or monopolistic-competition (Krugman or Melitz) integrals
-  remains outside this formalisation.
+  The general derivation of Lemma 1 (perfect competition: Armington or
+  Eaton–Kortum) and Lemma 2 (monopolistic competition: Krugman or Melitz)
+  from micro-level integrals remains outside this formalisation.
 * **Complete — structural CES-Armington gravity.** In `StructuralGravity.lean`,
-  `StructuralPath.toMacroPath` constructs an axiom-free instance from C¹ wage
-  and trade-cost paths. It proves both (i) and (ii) by differentiating the
-  CES price index and expenditure shares.
+  `StructuralPath.toMacroPath` constructs an instance with no additional axioms
+  from C¹ wage and trade-cost paths. It proves both (i) and (ii) by
+  differentiating the CES price index and expenditure shares.
 * **Complete — finite shocks and Proposition 2 for this structure.**
   `StructuralEconomy.SameFundamentals.proposition1` proves (9) directly
   between states with unchanged domestic trade cost, even if the domestic
-  wage changes. The same namespace gives (11)–(12) in `lamHat_eq`, `lam_eq`
-  and `wage_eq_hats`. The wage equation assumes counterfactual trade balance.
+  wage changes. The same namespace gives bilateral share response (B3) in
+  `lamHat_eq`/`lam_eq`, domestic share response (11) in
+  `domestic_lamHat_of_fixed`, and counterfactual wage balance (B5) (equivalent
+  to (12) since `Yᵢ > 0`) in `wage_eq_hats`. The wage equation assumes
+  counterfactual trade balance.
   Labour is fixed, so nominal income changes in proportion to the wage.
 
 **Autarky.** Strictly positive shares rule out a unit domestic share when

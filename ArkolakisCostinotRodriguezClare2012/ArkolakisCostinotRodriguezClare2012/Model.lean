@@ -20,7 +20,7 @@ namespace ArkolakisCostinotRodriguezClare2012
 open Set
 
 /-- A C¹ path for importer `j`. The last two fields are the price envelope (A10) and
-relative CES import demand (A13)–(A14). Derivatives are taken within the closed interval. -/
+the R3 simplification of relative CES import demand (A13). Derivatives are taken within the closed interval. -/
 structure MacroPath where
   n : ℕ
   j : Fin n

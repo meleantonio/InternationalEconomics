@@ -31,11 +31,12 @@ identifies the declaration for each claim.
   and nominal income equal their initial values. The resulting zero
   derivatives are proved. Fixing income is what gives the minus sign
   between changes in log real income and log prices.
-* **Partial — Lemma 1 and the macro route to (9)–(10).** The two inputs are
-  the price envelope (A10) and the relative log-share response (A13)–(A14).
-  Lean proves the implications from these inputs. It does not derive the
-  general Lemma 1 from the underlying Armington or Eaton–Kortum
-  perfect-competition integrals or the Krugman or Melitz
+* **Partial — Lemmas 1–2 and the macro route to (9)–(10).** The two inputs are
+  the price envelope (A10) and the R3 simplification of the relative log-share
+  response (A13) (from which Lean derives the price response (A14) in
+  `Proposition1.lean`). Lean proves the implications from these inputs. It does
+  not derive Lemma 1 from the underlying Armington or Eaton–Kortum
+  perfect-competition integrals, nor Lemma 2 from the Krugman or Melitz
   monopolistic-competition integrals.
 
 ## Autarky and comparative statics
@@ -75,9 +76,11 @@ identifies the declaration for each claim.
   Real income is the wage bill divided by the price index. The real wage
   divides the wage alone by that index.
 * **Complete — hat algebra for fixed exporter masses.** A hat denotes a
-  counterfactual level divided by its positive baseline. Equation (11)
-  allows all wages and trade costs to change. Its inverse-sum domestic
-  specialisation fixes both domestic hats to one. Equation (12) additionally
-  assumes trade balance in the counterfactual for every exporter. The
+  counterfactual level divided by its positive baseline. The bilateral share
+  equation (B3) (`lamHat_eq`) allows all wages and trade costs to change; its
+  inverse-sum domestic specialisation with unit domestic hats is equation (11)
+  (`domestic_lamHat_of_fixed`). Counterfactual trade balance for every exporter
+  gives (B5) (`wage_eq_hats`), which is equivalent to equation (12) since
+  `Yᵢ > 0`. The
   equations characterise the wage changes conditional on balance. Existence,
   uniqueness and a numerical solver for those changes are outside scope.

@@ -36,7 +36,7 @@ namespace ArkolakisCostinotRodriguezClare2012
 open Set
 
 /-- A C¹ path for importer `j`. The last two fields are the price envelope (A10) and
-relative CES import demand (A13)–(A14). Derivatives are taken within the closed interval. -/
+the R3 simplification of relative CES import demand (A13). Derivatives are taken within the closed interval. -/
 structure MacroPath where
   n : ℕ
   j : Fin n
@@ -525,7 +525,7 @@ theorem envelope (s : ℝ) :
   rw [StructuralEconomy.lam, one_div, ← mul_div_assoc, mul_left_comm,
     inv_mul_cancel_left₀ p.hε.ne, div_mul_eq_mul_div, costGrowth]
 
-/-- Hypothesis (ii), CES relative demand (A13)–(A14). The common growth term cancels. -/
+/-- Hypothesis (ii), R3 simplification of CES relative demand (A13). The common growth term cancels. -/
 theorem ces (i : Fin n) (s : ℝ) :
     p.lam' i s / (p.state s).lam i p.j - p.lam' p.j s / (p.state s).lam p.j p.j =
       p.ε * (p.c' i s / p.c i s - p.c' p.j s / p.c p.j s) := by
@@ -630,7 +630,7 @@ theorem Φ_ratio (h : e.SameFundamentals e') (j : Fin n) :
   refine Finset.sum_congr rfl fun i _ ↦ ?_
   rw [← h.A_ratio, lam, div_mul_eq_mul_div, mul_div_cancel₀ _ (e.A_pos i j).ne']
 
-/-- **Proposition 2**, (11) for any bilateral share. -/
+/-- **Proposition 2** / Appendix B, (B3) for any bilateral share (specialises to (11) for the domestic share in `domestic_lamHat_of_fixed`). -/
 theorem lamHat_eq (h : e.SameFundamentals e') (i j : Fin n) :
     e.lamHat e' i j = (e.wHat e' i * e.tauHat e' i j) ^ e.ε /
       (∑ k, e.lam k j * (e.wHat e' k * e.tauHat e' k j) ^ e.ε) := by
