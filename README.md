@@ -46,6 +46,12 @@ chapters and both appendices are formalised: 2,537 theorems in thirteen projects
 | [TradeEndogenousGrowth](Feenstra/TradeEndogenousGrowth/README.md) | 10. Trade and Endogenous Growth | 227 theorems: productivity with markups, Bhagwati's immiserizing growth and Findlay–Grubert, variety growth in autarky and with knowledge spillovers, the Feenstra (1996) theorem with its missing hypotheses, Sato–Vartia and the new-goods price index; Immiserizing growth and variety-growth paths solved from equilibrium conditions, not assumed differentiable; existence of the Feenstra (1996) equilibrium for all parameters with a larger home country | [Chapter overview](Feenstra/TradeEndogenousGrowth/README.md) |
 | [Multinationals](Feenstra/Multinationals/README.md) | 11. Multinationals and Organization of the Firm | 176 theorems: gains from capital inflows and Mundell's substitution of factor movements for trade, vertical multinationals and the enlarged FPE set, horizontal multinationals and Markusen–Venables with part (c) corrected, Rauch–Trindade matching on its correct domain; Rauch–Trindade elasticity and Problem 11.2 solved from their equilibrium equations | [Chapter overview](Feenstra/Multinationals/README.md) |
 
+## Research papers
+
+| Project | Paper | Checked results | Start here |
+| --- | --- | --- | --- |
+| [ArkolakisCostinotRodriguezClare2012](ArkolakisCostinotRodriguezClare2012/README.md) | Arkolakis, Costinot and Rodríguez-Clare (2012), “New Trade Models, Same Old Gains?” | 59 theorems: the welfare formula under the macro hypotheses, a structural CES gravity derivation, autarky and gains from trade, finite shocks and the balanced-trade wage equations in hats | [Paper overview](ArkolakisCostinotRodriguezClare2012/README.md) |
+
 ## Scope
 
 The projects formalise all ten chapters of the book, in order: the two-period
@@ -66,7 +72,7 @@ overshooting, credibility of monetary policy, regime choice), and the
 sticky-price two-country model (the redux model, nontradables, pass-through), with
 uncertainty as a finite set
 of states or a tree of histories. Provable end-of-chapter exercises are included. The
-projects together check 5372 theorems.
+ten Obstfeld–Rogoff projects together check 5372 theorems.
 
 Where the book argues from a diagram, the Lean statement is a theorem with
 explicit hypotheses. Where the book leaves a hypothesis implicit (interiority,
@@ -94,7 +100,7 @@ proof without importing its compiled project module, and audits each named
 declaration's transitive axioms. Only `propext`, `Classical.choice`, and
 `Quot.sound` are allowed. Warnings, failed proofs, or placeholder axioms fail
 the check. Every file carries the Apache 2.0 header that Mathlib's header linter
-checks. GitHub Actions runs all five projects independently on pushes and pull
+checks. GitHub Actions runs each project independently on pushes and pull
 requests. The generated `verification/verification.json` records source hashes
 and axiom lists. Proof checking happens in Lean's kernel; the JSON is a record
 of a run.
