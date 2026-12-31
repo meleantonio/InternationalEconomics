@@ -21,7 +21,8 @@ jobs:
                   Feenstra/GainsFromTrade, Feenstra/DiscreteChoice,
                   Feenstra/TariffsDumping, Feenstra/QuotasSubsidies,
                   Feenstra/PoliticalEconomy, Feenstra/TradeEndogenousGrowth,
-                  Feenstra/Multinationals]
+                  Feenstra/Multinationals,
+                  ArkolakisCostinotRodriguezClare2012]
     defaults:
       run:
         working-directory: ${{ matrix.project }}

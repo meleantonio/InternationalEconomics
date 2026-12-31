@@ -1,0 +1,1586 @@
+{
+  "checked_at_utc": "2026-12-31T20:01:33.564091+00:00",
+  "theorems": 59,
+  "module_theorems": {
+    "ArkolakisCostinotRodriguezClare2012/Model.lean": 5,
+    "ArkolakisCostinotRodriguezClare2012/Proposition1.lean": 15,
+    "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean": 39
+  },
+  "audited_declarations": 155,
+  "declarations": [
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath",
+      "kind": "structure",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.mk",
+      "kind": "constructor",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.n",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.j",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.h\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.c",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.lam",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.P",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.Y",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.c_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.lam_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.P_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.Y_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.c_domestic",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.Y_const",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.sum_lam",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.c'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.lam'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.P'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_c",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_lam",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_P",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_c'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_lam'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_P'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.envelope",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.ces",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.W",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.W_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.domestic_lt_one",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_Y",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.c'_domestic",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.sum_lam'",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy",
+      "kind": "structure",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.mk",
+      "kind": "constructor",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.h\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c7",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.N",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.w",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c4",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.L",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c7_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.N_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.w_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c4_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.L_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.Y",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.A",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03a6",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lam",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.P",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.W",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.realWage",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Model.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.weighted_ces",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.price_ratio",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_lam",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_P",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_W",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.log_W_invariant",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.proposition1_log",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.proposition1",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.corollary1",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.MacroPath.tendsto_autarky",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT_mem_Ioo",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT_one",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT_strictAntiOn_share",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT_lt_of_inv_abs_lt",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.GFT_strictMonoOn_elasticity",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/Proposition1.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.Y_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.A_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03a6_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lam_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.sum_lam",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.domestic_lt_one",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.P_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.W_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.realWage_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.autarkyWelfare",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.autarky_ratio",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.gains_from_trade",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath",
+      "kind": "structure",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.mk",
+      "kind": "constructor",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.j",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.h\u03b5",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c7",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.N",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.L",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c7_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.N_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.L_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.w",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.w_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4_pos",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.w_domestic",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4_domestic",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.w'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_w",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_\u03c4",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_w'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_\u03c4'",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.state",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.c",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.c'",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.c_pos",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_c",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_c'",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.A_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.costGrowth",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_costGrowth",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_A",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03a6'",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_\u03a6",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03a6Growth",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_\u03a6Growth",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.lam'",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_lam",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_lam'",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.P'",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_P",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_P'",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.envelope",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.ces",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.toMacroPath",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralPath.proposition1",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals",
+      "kind": "structure",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.mk",
+      "kind": "constructor",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03b5_eq",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03c7_eq",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.N_eq",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.L_eq",
+      "kind": "projection",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.BalancedTrade",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.wHat",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.tauHat",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lamHat",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.PHat",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.WHat",
+      "kind": "def",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.Y_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.A_ratio",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03a6_ratio",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.lamHat_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.lam_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.domestic_lamHat",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.domestic_lamHat_of_fixed",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.PHat_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.WHat_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.proposition1",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.corollary1",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.wage_eq",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    },
+    {
+      "name": "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.wage_eq_hats",
+      "kind": "theorem",
+      "module": "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+    }
+  ],
+  "full_build": "passed",
+  "fresh_source_compilation": "passed",
+  "fresh_source_lint_options": [
+    "-Dlinter.mathlibStandardSet=true",
+    "-Dlinter.style.header=false"
+  ],
+  "axioms": {
+    "ArkolakisCostinotRodriguezClare2012.MacroPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.j": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.h\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.c_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.lam_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.P_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.Y_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.c_domestic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.Y_const": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.sum_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.c'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.lam'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.P'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_c'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_lam'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.continuous_P'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.ces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.W_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.domestic_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.c'_domestic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.sum_lam'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.h\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c7_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.N_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.w_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03c4_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.L_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.Y": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03a6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.realWage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.weighted_ces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.price_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.hasDeriv_log_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.log_W_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.proposition1_log": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.proposition1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.corollary1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.MacroPath.tendsto_autarky": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT_mem_Ioo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT_strictAntiOn_share": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT_lt_of_inv_abs_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.GFT_strictMonoOn_elasticity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.Y_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.A_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.\u03a6_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lam_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.sum_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.domestic_lt_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.P_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.W_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.realWage_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.autarkyWelfare": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.autarky_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.gains_from_trade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.j": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.h\u03b5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c7": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.L": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c7_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.N_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.L_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.w_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.w_domestic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4_domestic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.w'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03c4'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_w": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_\u03c4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_w'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_\u03c4'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.c'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.c_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_c": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_c'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.A_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.costGrowth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_costGrowth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_A": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03a6'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_\u03a6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.\u03a6Growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_\u03a6Growth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.lam'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_lam": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_lam'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.P'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.hasDeriv_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.continuous_P'": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.envelope": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.ces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.toMacroPath": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralPath.proposition1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.mk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03b5_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03c7_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.N_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.L_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.BalancedTrade": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.wHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.tauHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.lamHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.PHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.WHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.Y_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.A_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.\u03a6_ratio": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.lamHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.lam_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.domestic_lamHat": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.domestic_lamHat_of_fixed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.PHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.WHat_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.proposition1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.corollary1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.wage_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ArkolakisCostinotRodriguezClare2012.StructuralEconomy.SameFundamentals.wage_eq_hats": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_sha256": {
+    "ArkolakisCostinotRodriguezClare2012/Model.lean": "ae5483e56f42d936db826109d074d2e545c06cef8ff5c0dc2254013a8d83a7c7",
+    "ArkolakisCostinotRodriguezClare2012/Proposition1.lean": "226e2dbdfde0012a91d090d1774936540a20b406b848cc070db3477a57bcfe9a",
+    "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean": "9595e7c511fa730c7d2199765194e27d4857d4f26c62f7576ff5268bc566f198",
+    "ArkolakisCostinotRodriguezClare2012.lean": "ae1b374faa74563c93573efcd79775d06b5cb2c564c41be2ade9292aecc754ee",
+    "lean-toolchain": "8733782dc070a99b312039cda424f601b80f3be6f6f512627da5ba25adc27632",
+    "lakefile.toml": "2ffb6de48760153ca7df6512f3cf81e9253ab0750d5d74158a032b326fa7914e",
+    "lake-manifest.json": "5105cd8114464a471a8eef7098860c871ce57a7e3a24849b7f28548b8c5d60d9",
+    "proof-manifest.json": "717780cc59b876c94a668153d1bcc4111093a9c51ff8a06e27c9d81a4eac7bf2",
+    "scripts/verify.py": "45f9142ac49cd50254421086fb1b73db067e19c62278fb208e11e9b1da81ec97",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "fresh_audit_sha256": "f86c95fb731374218745ef82a14f2e9f67186d92f26c19a16306449ca40697b2",
+  "lean_toolchain": "leanprover/lean4:v4.34.0",
+  "scope": "Proposition 1 and Corollary 1 under the macro differential hypotheses of Appendix A1, gains-from-trade comparative statics, a structural CES-Armington instance, finite shocks and Proposition 2 in hats with fixed exporter masses. The general microeconomic derivation of Lemma 1 is outside the scope. The project checks 59 theorems and audits 155 declarations.",
+  "source": "Costas Arkolakis, Arnaud Costinot and Andr\u00e9s Rodr\u00edguez-Clare (2012), New Trade Models, Same Old Gains?, American Economic Review 102(1): 94\u2013130. DOI 10.1257/aer.102.1.94. Numbering follows the MIT DSpace post-peer-review manuscript (29 Dec 2010), http://hdl.handle.net/1721.1/61737."
+}

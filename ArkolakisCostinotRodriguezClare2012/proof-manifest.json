@@ -1,0 +1,15 @@
+{
+  "library": "ArkolakisCostinotRodriguezClare2012",
+  "modules": [
+    "ArkolakisCostinotRodriguezClare2012/Model.lean",
+    "ArkolakisCostinotRodriguezClare2012/Proposition1.lean",
+    "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean"
+  ],
+  "theorem_counts": {
+    "ArkolakisCostinotRodriguezClare2012/Model.lean": 5,
+    "ArkolakisCostinotRodriguezClare2012/Proposition1.lean": 15,
+    "ArkolakisCostinotRodriguezClare2012/StructuralGravity.lean": 39
+  },
+  "scope": "Proposition 1 and Corollary 1 under the macro differential hypotheses of Appendix A1, gains-from-trade comparative statics, a structural CES-Armington instance, finite shocks and Proposition 2 in hats with fixed exporter masses. The general microeconomic derivation of Lemma 1 is outside the scope. The project checks 59 theorems and audits 155 declarations.",
+  "source": "Costas Arkolakis, Arnaud Costinot and Andrés Rodríguez-Clare (2012), New Trade Models, Same Old Gains?, American Economic Review 102(1): 94–130. DOI 10.1257/aer.102.1.94. Numbering follows the MIT DSpace post-peer-review manuscript (29 Dec 2010), http://hdl.handle.net/1721.1/61737."
+}
